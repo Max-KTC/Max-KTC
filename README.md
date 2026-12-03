@@ -33,4 +33,4 @@ Basic exercises from the course 01204223, kept as a record of what I've learned.
 
 ## 📫 Contact
 
-📧 kittichet.piriyapanyaporn@gmail.com
+📧 kittichet.piri@gmail.com
